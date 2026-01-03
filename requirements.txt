@@ -6,7 +6,7 @@ Requests==2.31.0
 sentence_transformers==2.5.1
 spacy
 tqdm==4.66.2
-transformers==4.38.2
+transformers==4.53.0
 accelerate
 bitsandbytes
 jupyter
